@@ -1,0 +1,27 @@
+#python
+__pycache__/
+*.pyc
+*.pyo
+*pyd
+
+#virtual enviroment
+dj/
+.dj/
+env
+
+# media uploads
+media/
+uploads/
+
+# Enviroment
+.env
+
+# static
+staticfiles/
+
+# log
+.log
+
+# OS files
+.DS_store
+Thumbs.db

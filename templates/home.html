@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 class="text-2x1 font-bold mb-4">My Files</h1>
+
+<div class="grid grid-cols-3 gap-4">
+	{% for f in files %}
+	<div class="bg-white p-4 shadow">
+		<p clas="font-bold">{{ f.title }}</p>
+
+		{% if f.file.url|lower|slice:"-4" == ".mp4" %}
+		<video class="w-full rounded bg-black" controls preload="metadata">
+			<source src="{{ f.file.url }}">
+		</video>
+
+		{% else %}
+			<img src="{{ f.file.url }}" class="w-full rounded">
+		{% endif %}
+
+	</div>
+	{% endfor %}
+</div>
+{% endblock %}
+
+
+
